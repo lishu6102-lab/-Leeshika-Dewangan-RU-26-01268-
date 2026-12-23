@@ -1,0 +1,28 @@
+body {
+    font-family: Arial;
+    background-color: lightblue;
+    text-align: center;
+}
+h1 {
+    color: darkblue;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+.course {
+    background-color: white;
+    border: 2px solid blue;
+    padding: 20px;
+    margin: 10px;
+}
+a:hover {
+    color: red;
+}
+@media screen and (max-width: 600px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
